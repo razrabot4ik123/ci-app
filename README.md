@@ -1,7 +1,7 @@
 # Example app for CI Hexlet course
 # Hexlet CI App
 
-test
+[![Node CI](https://github.com/razrabot4ik123/ci-app/actions/workflows/ci.yml/badge.svg)](https://github.com/razrabot4ik123/ci-app/actions/workflows/ci.yml)
 
 Starting boilerplate of [Strapi](https://strapi.io/) application
 
